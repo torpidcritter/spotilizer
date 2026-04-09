@@ -1,0 +1,12 @@
+track_id,track_name,artist_name,danceability,energy,key,loudness,mode,speechiness,acousticness,instrumentalness,liveness,valence,tempo,duration_ms,popularity
+"7qiZpU6qcYfHdrBk09L90M","Blinding Lights","The Weeknd",0.514,0.730,1,-5.934,1,0.0598,0.00146,0.000095,0.0897,0.334,171.005,200040,95
+"0VjIj9R9nsEs7m6YmS7YvR","Dance Monkey","Tones and I",0.825,0.593,6,-6.401,0,0.0988,0.688,0.000161,0.170,0.540,98.078,209755,90
+"0sq79pP9u99NstHpqS6QvH","The Box","Roddy Ricch",0.896,0.586,10,-6.687,0,0.0559,0.104,0.0,0.790,0.642,116.971,196653,88
+"24JZFndZ620U9YnN9o68u6","Roses - Imanbek Remix","SAINt JHN",0.785,0.721,8,-5.457,1,0.148,0.0149,0.00432,0.285,0.894,121.962,176219,85
+"3uc8S7qD7STq0pTj7pS6T6","Don't Start Now","Dua Lipa",0.793,0.793,11,-4.521,0,0.0830,0.0123,0.0,0.0951,0.677,123.950,183290,83
+"2190pS7qD7STq0pTj7pS6T","Circles","Post Malone",0.695,0.762,0,-3.497,1,0.0395,0.192,0.00244,0.0863,0.553,120.042,215280,82
+"7890pS7qD7STq0pTj7pS6T","Someone You Loved","Lewis Capaldi",0.501,0.405,1,-5.679,1,0.0319,0.751,0.0,0.105,0.446,109.891,182161,81
+"4560pS7qD7STq0pTj7pS6T","Rockstar","DaBaby",0.746,0.690,11,-7.956,1,0.164,0.124,0.0,0.101,0.497,89.977,181733,80
+"1230pS7qD7STq0pTj7pS6T","Watermelon Sugar","Harry Styles",0.548,0.816,0,-4.209,1,0.0465,0.122,0.0,0.335,0.557,94.759,174000,75
+"0000pS7qD7STq0pTj7pS6T","Goodbyes","Post Malone",0.580,0.653,5,-3.812,1,0.0776,0.447,0.0,0.111,0.175,150.231,174960,65
+"9999pS7qD7STq0pTj7pS6T","Unpopular Song","Unknown",0.400,0.300,2,-12.000,0,0.0300,0.900,0.1,0.050,0.100,80.000,200000,30
